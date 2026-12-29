@@ -1,5 +1,7 @@
 # WorkStudy Optimizer
 
+**[Open the live application →](https://witold-czarny.github.io/workstudy-optimizer/)**
+
 A browser-based work availability planner for university students balancing classes and employment.
 
 ## Features
