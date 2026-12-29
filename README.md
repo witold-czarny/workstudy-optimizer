@@ -8,7 +8,9 @@ A browser-based work availability planner for university students balancing clas
 - Editable weekly timetable with odd/even-week classes.
 - Dynamic-programming schedule optimization in 15-minute increments, considering work hours, commuting, minimum work blocks, daily caps, available weekdays and office-day requirements.
 - Weekly calendar and two-week capacity comparison.
-- Independent job-requirement compatibility analysis.
+- What-if analysis: compare three editable weekly targets under identical constraints.
+- Independent job-requirement compatibility analysis, including a transparent 0–100 schedule compatibility score (hours and office-day coverage in the weaker week; not a hiring prediction).
+- Smart recommendations: independently recalculate alternative work constraints and compare the resulting weekly hours, capacity and fit score.
 - Downloadable PDF and CSV availability reports without class names.
 - Polish and English interface, local browser storage, no dependencies.
 
